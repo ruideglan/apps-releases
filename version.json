@@ -8,11 +8,11 @@
     "forceUpdate": false
   },
   "com.agende": {
-    "versionCode": 51,
-    "versionName": "1.0.51",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.agende-v1.0.51/agende.apk",
-    "publishedAt": "2026-11-18T15:24:48Z",
-    "notes": "fix(whatsapp): atualizar fluxo de envio e script de publicação com assinatura KeyStore (v1.0.51)",
+    "versionCode": 57,
+    "versionName": "1.0.57",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.agende-v1.0.57/agende.apk",
+    "publishedAt": "2026-12-03T21:19:04Z",
+    "notes": "Correcao de conflito de agenda por profissional e intervalo individual de servicos na mesma comanda.",
     "forceUpdate": false
   },
   "com.lumi.idiomas": {
