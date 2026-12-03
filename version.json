@@ -8,11 +8,11 @@
     "forceUpdate": false
   },
   "com.agende": {
-    "versionCode": 57,
-    "versionName": "1.0.57",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.agende-v1.0.57/agende.apk",
-    "publishedAt": "2026-12-03T21:19:04Z",
-    "notes": "Correcao de conflito de agenda por profissional e intervalo individual de servicos na mesma comanda.",
+    "versionCode": 58,
+    "versionName": "1.0.58",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.agende-v1.0.58/agende.apk",
+    "publishedAt": "2026-12-03T21:33:00Z",
+    "notes": "Ajuste de centralizacao/altura dos modais de exclusao, dropdown personalizado para profissional e remocao de autofocus na busca de servicos/profissionais.",
     "forceUpdate": false
   },
   "com.lumi.idiomas": {
