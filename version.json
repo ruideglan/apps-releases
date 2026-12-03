@@ -8,11 +8,11 @@
     "forceUpdate": false
   },
   "com.agende": {
-    "versionCode": 58,
-    "versionName": "1.0.58",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.agende-v1.0.58/agende.apk",
-    "publishedAt": "2026-12-03T21:33:00Z",
-    "notes": "Ajuste de centralizacao/altura dos modais de exclusao, dropdown personalizado para profissional e remocao de autofocus na busca de servicos/profissionais.",
+    "versionCode": 59,
+    "versionName": "1.0.59",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.agende-v1.0.59/agende.apk",
+    "publishedAt": "2026-12-03T21:43:03Z",
+    "notes": "Remocao de autofocus na escolha do cliente e ajuste do rodape do agendamento quando o teclado esta aberto.",
     "forceUpdate": false
   },
   "com.lumi.idiomas": {
