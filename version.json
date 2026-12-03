@@ -8,11 +8,11 @@
     "forceUpdate": false
   },
   "com.agende": {
-    "versionCode": 59,
-    "versionName": "1.0.59",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.agende-v1.0.59/agende.apk",
-    "publishedAt": "2026-12-03T21:43:03Z",
-    "notes": "Remocao de autofocus na escolha do cliente e ajuste do rodape do agendamento quando o teclado esta aberto.",
+    "versionCode": 60,
+    "versionName": "1.0.60",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.agende-v1.0.60/agende.apk",
+    "publishedAt": "2026-12-03T21:57:07Z",
+    "notes": "Substitui botao de sincronizacao na sidebar mobile por Verificar atualizacao exibindo versao e origem (PlayStore ou OTA).",
     "forceUpdate": false
   },
   "com.lumi.idiomas": {
