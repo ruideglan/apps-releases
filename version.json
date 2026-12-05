@@ -32,11 +32,11 @@
     "forceUpdate": false
   },
   "com.denaro": {
-    "versionCode": 57,
-    "versionName": "1.5.0",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.denaro-v1.5.0/denaro.apk",
-    "publishedAt": "2026-11-25T12:47:40Z",
-    "notes": "Notificações e exportação DRE em PDF (v1.5.0)",
+    "versionCode": 58,
+    "versionName": "1.5.58",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.denaro-v1.5.58/denaro.apk",
+    "publishedAt": "2026-12-05T12:18:52Z",
+    "notes": "Intervalo mínimo de 45s entre cobranças WhatsApp no disparo em lote e no cron.",
     "forceUpdate": false
   },
   "com.treselascalc.app": {
