@@ -32,11 +32,11 @@
     "forceUpdate": false
   },
   "com.denaro": {
-    "versionCode": 59,
-    "versionName": "1.5.59",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.denaro-v1.5.59/denaro.apk",
-    "publishedAt": "2026-12-07T14:31:12Z",
-    "notes": "Corrige criação de lançamentos recorrentes em transactions (remove referência inexistente à tabela series).",
+    "versionCode": 60,
+    "versionName": "1.5.60",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.denaro-v1.5.60/denaro.apk",
+    "publishedAt": "2026-12-07T14:51:26Z",
+    "notes": "Move verificação de atualização OTA para o rodapé da Sidebar acima do logout.",
     "forceUpdate": false
   },
   "com.treselascalc.app": {
