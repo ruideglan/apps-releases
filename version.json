@@ -32,11 +32,11 @@
     "forceUpdate": false
   },
   "com.denaro": {
-    "versionCode": 61,
-    "versionName": "1.5.61",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.denaro-v1.5.61/denaro.apk",
-    "publishedAt": "2026-12-07T14:54:45Z",
-    "notes": "Layout em 2 colunas e seletor de dia estilo calendário com salvamento automático em Configurações Gerais.",
+    "versionCode": 62,
+    "versionName": "1.5.62",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.denaro-v1.5.62/denaro.apk",
+    "publishedAt": "2026-12-09T17:15:29Z",
+    "notes": "Atualização com melhorias de desempenho e correções gerais.",
     "forceUpdate": false
   },
   "com.treselascalc.app": {
