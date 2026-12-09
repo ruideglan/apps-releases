@@ -54,5 +54,15 @@
     "publishedAt": "2026-11-11T03:20:40Z",
     "notes": "Implementação do plugin nativo AppInstaller e suporte a atualização OTA direta via FileProvider",
     "forceUpdate": false
+  },
+  "com.lucenastudio.paintweb": {
+    "versionCode": 10000,
+    "versionName": "1.0.0",
+    "exeUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.lucenastudio.paintweb-v1.0.0/PaintWeb-LucenaStudio-Setup-1.0.0.exe",
+    "manifestUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.lucenastudio.paintweb-latest/latest.yml",
+    "platform": "windows",
+    "publishedAt": "2026-12-09T21:46:34Z",
+    "notes": "refactor(desktop): migrate OTA updates to external repository",
+    "forceUpdate": false
   }
 }
