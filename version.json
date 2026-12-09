@@ -32,11 +32,11 @@
     "forceUpdate": false
   },
   "com.denaro": {
-    "versionCode": 63,
-    "versionName": "1.5.63",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.denaro-v1.5.63/denaro.apk",
-    "publishedAt": "2026-12-09T17:59:09Z",
-    "notes": "Melhoria no modal de convites exibindo convites restantes e cadastros disponíveis por código.",
+    "versionCode": 64,
+    "versionName": "1.5.64",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.denaro-v1.5.64/denaro.apk",
+    "publishedAt": "2026-12-09T18:11:57Z",
+    "notes": "Modal de convites em tela cheia (edge-to-edge) no mobile.",
     "forceUpdate": false
   },
   "com.treselascalc.app": {
