@@ -32,11 +32,11 @@
     "forceUpdate": false
   },
   "com.denaro": {
-    "versionCode": 65,
-    "versionName": "1.5.65",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.denaro-v1.5.65/denaro.apk",
-    "publishedAt": "2026-12-11T10:32:29Z",
-    "notes": "Ativação de otimização DEX (R8) e redução de recursos para conformidade Google Play.",
+    "versionCode": 66,
+    "versionName": "1.5.66",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.denaro-v1.5.66/denaro.apk",
+    "publishedAt": "2026-12-11T10:52:02Z",
+    "notes": "Adiciona data de cadastro na gestão de usuários e corrige sobreposição do menu de ações.",
     "forceUpdate": false
   },
   "com.treselascalc.app": {
