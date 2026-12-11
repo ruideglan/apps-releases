@@ -3,8 +3,8 @@
     "versionCode": 58,
     "versionName": "1.0.58",
     "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.nutreiner-v1.0.58/nutreiner.apk",
-    "publishedAt": "2026-11-26T01:54:01Z",
-    "notes": "Correção do ícone de notificação",
+    "publishedAt": "2026-12-11T12:05:09Z",
+    "notes": "Correcao de seguranca e otimizacao DEX (R8 ativado) para conformidade Google Play 2027",
     "forceUpdate": false
   },
   "com.agende": {
