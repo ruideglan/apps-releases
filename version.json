@@ -56,13 +56,13 @@
     "forceUpdate": false
   },
   "com.lucenastudio.paintweb": {
-    "versionCode": 10004,
-    "versionName": "1.0.4",
-    "exeUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.lucenastudio.paintweb-v1.0.4/PaintWeb-LucenaStudio-Setup-1.0.4.exe",
+    "versionCode": 10005,
+    "versionName": "1.0.5",
+    "exeUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.lucenastudio.paintweb-v1.0.5/PaintWeb-LucenaStudio-Setup-1.0.5.exe",
     "manifestUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.lucenastudio.paintweb-latest/latest.yml",
     "platform": "windows",
-    "publishedAt": "2026-12-12T13:05:49Z",
-    "notes": "refactor(studio): optimize rendering, history image tracking, and caching",
+    "publishedAt": "2026-12-12T14:29:12Z",
+    "notes": "feat(studio): add new tools, layer actions, and nested node support",
     "forceUpdate": false
   }
 }
