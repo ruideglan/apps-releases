@@ -32,11 +32,11 @@
     "forceUpdate": false
   },
   "com.denaro": {
-    "versionCode": 66,
-    "versionName": "1.5.66",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.denaro-v1.5.66/denaro.apk",
-    "publishedAt": "2026-12-11T10:52:02Z",
-    "notes": "Adiciona data de cadastro na gestão de usuários e corrige sobreposição do menu de ações.",
+    "versionCode": 67,
+    "versionName": "1.5.67",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.denaro-v1.5.67/denaro.apk",
+    "publishedAt": "2026-12-12T12:33:37Z",
+    "notes": "Assistente passo a passo de perfil/menus, controle do OrbiAI e Análise IA na Web e ocultação do Menu Mobile no desktop.",
     "forceUpdate": false
   },
   "com.treselascalc.app": {
