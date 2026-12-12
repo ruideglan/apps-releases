@@ -56,13 +56,13 @@
     "forceUpdate": false
   },
   "com.lucenastudio.paintweb": {
-    "versionCode": 10006,
-    "versionName": "1.0.6",
-    "exeUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.lucenastudio.paintweb-v1.0.6/PaintWeb-LucenaStudio-Setup-1.0.6.exe",
+    "versionCode": 10007,
+    "versionName": "1.0.7",
+    "exeUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.lucenastudio.paintweb-v1.0.7/PaintWeb-LucenaStudio-Setup-1.0.7.exe",
     "manifestUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.lucenastudio.paintweb-latest/latest.yml",
     "platform": "windows",
-    "publishedAt": "2026-12-12T15:48:24Z",
-    "notes": "feat(vector): enhance shape tools, color picker, and vector support",
+    "publishedAt": "2026-12-12T15:59:01Z",
+    "notes": "feat(ui): add top quick conversion button for vector curves",
     "forceUpdate": false
   }
 }
