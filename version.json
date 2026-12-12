@@ -56,13 +56,13 @@
     "forceUpdate": false
   },
   "com.lucenastudio.paintweb": {
-    "versionCode": 10002,
-    "versionName": "1.0.2",
-    "exeUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.lucenastudio.paintweb-v1.0.2/PaintWeb-LucenaStudio-Setup-1.0.2.exe",
+    "versionCode": 10003,
+    "versionName": "1.0.3",
+    "exeUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.lucenastudio.paintweb-v1.0.3/PaintWeb-LucenaStudio-Setup-1.0.3.exe",
     "manifestUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.lucenastudio.paintweb-latest/latest.yml",
     "platform": "windows",
-    "publishedAt": "2026-12-09T22:44:48Z",
-    "notes": "fix(ota): improve desktop update flow and status handling",
+    "publishedAt": "2026-12-12T12:04:18Z",
+    "notes": "feat(app): add about modal and manual ota update flow",
     "forceUpdate": false
   }
 }
