@@ -56,13 +56,13 @@
     "forceUpdate": false
   },
   "com.lucenastudio.paintweb": {
-    "versionCode": 10007,
-    "versionName": "1.0.7",
-    "exeUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.lucenastudio.paintweb-v1.0.7/PaintWeb-LucenaStudio-Setup-1.0.7.exe",
+    "versionCode": 10008,
+    "versionName": "1.0.8",
+    "exeUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.lucenastudio.paintweb-v1.0.8/PaintPRO-Desktop-Setup-1.0.8.exe",
     "manifestUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.lucenastudio.paintweb-latest/latest.yml",
     "platform": "windows",
-    "publishedAt": "2026-12-12T15:59:01Z",
-    "notes": "feat(ui): add top quick conversion button for vector curves",
+    "publishedAt": "2026-12-13T18:27:49Z",
+    "notes": "refactor: rename application from PaintWeb to PaintPRO Desktop",
     "forceUpdate": false
   }
 }
