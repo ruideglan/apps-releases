@@ -66,11 +66,11 @@
     "forceUpdate": false
   },
   "com.cleantv.launcher": {
-    "versionCode": 18,
-    "versionName": "2.0.3",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.cleantv.launcher-v2.0.3/lucenatv.apk",
-    "publishedAt": "2026-12-14T16:50:09Z",
-    "notes": "LucenaTV v2.0.3: Botão de pesquisa movido para uma lupa discreta ao lado do Wi-Fi (ativado apenas ao clicar), e correção definitiva do pulo involuntário de aba quando o sistema atualiza apps em segundo plano.",
+    "versionCode": 19,
+    "versionName": "2.0.4",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.cleantv.launcher-v2.0.4/lucenatv.apk",
+    "publishedAt": "2026-12-14T17:06:40Z",
+    "notes": "Destaque de foco em alto contraste (fundo branco + texto escuro + zoom) nos botões do modal de atualização OTA.",
     "forceUpdate": false
   }
 }
