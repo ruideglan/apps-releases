@@ -66,11 +66,11 @@
     "forceUpdate": false
   },
   "com.cleantv.launcher": {
-    "versionCode": 14,
-    "versionName": "1.9.3",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.cleantv.launcher-v1.9.3/lucenatv.apk",
-    "publishedAt": "2026-12-14T14:27:53Z",
-    "notes": "Atualização OTA do LucenaTV com melhorias e novos recursos.",
+    "versionCode": 15,
+    "versionName": "2.0.0",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.cleantv.launcher-v2.0.0/lucenatv.apk",
+    "publishedAt": "2026-12-14T15:14:47Z",
+    "notes": "LucenaTV v2.0.0: Atualização OTA via GitHub Releases, configurações em tela cheia por seções, modo Televisão (TV Aberta), seletor em grade com ícones para fixar/ocultar apps, foco inicial no primeiro app, círculos com cor intuitiva e reordenação corrigida no Início.",
     "forceUpdate": false
   }
 }
