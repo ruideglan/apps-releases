@@ -8,10 +8,10 @@
     "forceUpdate": false
   },
   "com.agende": {
-    "versionCode": 63,
-    "versionName": "1.0.63",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.agende-v1.0.63/agende.apk",
-    "publishedAt": "2026-12-14T20:18:26Z",
+    "versionCode": 64,
+    "versionName": "1.0.64",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.agende-v1.0.64/agende.apk",
+    "publishedAt": "2026-12-14T20:29:00Z",
     "notes": "Atualização com melhorias de desempenho e correções gerais.",
     "forceUpdate": false
   },
