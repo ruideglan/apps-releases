@@ -8,11 +8,11 @@
     "forceUpdate": false
   },
   "com.agende": {
-    "versionCode": 60,
-    "versionName": "1.0.60",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.agende-v1.0.60/agende.apk",
-    "publishedAt": "2026-12-03T21:57:07Z",
-    "notes": "Substitui botao de sincronizacao na sidebar mobile por Verificar atualizacao exibindo versao e origem (PlayStore ou OTA).",
+    "versionCode": 61,
+    "versionName": "1.0.61",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.agende-v1.0.61/agende.apk",
+    "publishedAt": "2026-12-14T16:18:54Z",
+    "notes": "Atualização com melhorias de desempenho e correções gerais.",
     "forceUpdate": false
   },
   "com.lumi.idiomas": {
