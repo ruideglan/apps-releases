@@ -64,5 +64,13 @@
     "publishedAt": "2026-12-13T19:22:28Z",
     "notes": "fix(cache): queue workspace saves and cancel pending timers on exit",
     "forceUpdate": false
+  },
+  "com.cleantv.launcher": {
+    "versionCode": 13,
+    "versionName": "1.9.2",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.cleantv.launcher-v1.9.2/lucenatv.apk",
+    "publishedAt": "2026-12-14T14:26:58Z",
+    "notes": "Atualização OTA do LucenaTV com melhorias e novos recursos.",
+    "forceUpdate": false
   }
 }
