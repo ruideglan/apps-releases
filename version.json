@@ -72,5 +72,13 @@
     "publishedAt": "2026-12-14T17:45:59Z",
     "notes": "Ativação de Launcher Padrão via Depuração USB (ADB local), Mapeador de Botões do controle (com captura de tecla e redirecionamento Plano B) e botões em alto contraste em todos os diálogos.",
     "forceUpdate": false
+  },
+  "com.retanumerica.app": {
+    "versionCode": 1,
+    "versionName": "1.0.0",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.retanumerica.app-v1.0.0/retanumerica.apk",
+    "publishedAt": "2026-12-15T00:40:20Z",
+    "notes": "Versão inicial da Reta Numérica Interativa (1 a 100) em app Android offline com 100 áudios embutidos.",
+    "forceUpdate": false
   }
 }
