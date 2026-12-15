@@ -66,11 +66,11 @@
     "forceUpdate": false
   },
   "com.cleantv.launcher": {
-    "versionCode": 20,
-    "versionName": "2.1.0",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.cleantv.launcher-v2.1.0/lucenatv.apk",
-    "publishedAt": "2026-12-14T17:45:59Z",
-    "notes": "Ativação de Launcher Padrão via Depuração USB (ADB local), Mapeador de Botões do controle (com captura de tecla e redirecionamento Plano B) e botões em alto contraste em todos os diálogos.",
+    "versionCode": 21,
+    "versionName": "2.1.1",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.cleantv.launcher-v2.1.1/lucenatv.apk",
+    "publishedAt": "2026-12-15T01:25:12Z",
+    "notes": "Ativação e blindagem de Acessibilidade via Depuração USB (ADB) com liberação de Configurações Restritas, whitelist de bateria e auto-religamento automático via WRITE_SECURE_SETTINGS.",
     "forceUpdate": false
   },
   "com.retanumerica.app": {
