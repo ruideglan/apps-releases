@@ -66,11 +66,11 @@
     "forceUpdate": false
   },
   "com.cleantv.launcher": {
-    "versionCode": 21,
-    "versionName": "2.1.1",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.cleantv.launcher-v2.1.1/lucenatv.apk",
-    "publishedAt": "2026-12-15T01:25:12Z",
-    "notes": "Ativação e blindagem de Acessibilidade via Depuração USB (ADB) com liberação de Configurações Restritas, whitelist de bateria e auto-religamento automático via WRITE_SECURE_SETTINGS.",
+    "versionCode": 22,
+    "versionName": "2.1.2",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.cleantv.launcher-v2.1.2/lucenatv.apk",
+    "publishedAt": "2026-12-15T01:36:12Z",
+    "notes": "Fim do loop no Mapeador de Botões: ativação via ADB agora inicia o mapeamento imediatamente, captura direta de teclas no diálogo e vigia automático (ContentObserver) para religar a Acessibilidade na hora.",
     "forceUpdate": false
   },
   "com.retanumerica.app": {
