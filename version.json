@@ -8,11 +8,11 @@
     "forceUpdate": false
   },
   "com.agende": {
-    "versionCode": 73,
-    "versionName": "1.0.73",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.agende-v1.0.73/agende.apk",
-    "publishedAt": "2026-12-19T01:59:55Z",
-    "notes": "Atualização com melhorias de desempenho e correções gerais.",
+    "versionCode": 74,
+    "versionName": "1.0.74",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.agende-v1.0.74/agende.apk",
+    "publishedAt": "2026-12-19T11:40:44Z",
+    "notes": "Modal Cadastrar Vendedor mais largo no PC e autocomplete de provedor de e-mail após o @ (PC e celular).",
     "forceUpdate": false
   },
   "com.lumi.idiomas": {
