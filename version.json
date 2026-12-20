@@ -8,11 +8,11 @@
     "forceUpdate": false
   },
   "com.agende": {
-    "versionCode": 76,
-    "versionName": "1.0.76",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.agende-v1.0.76/agende.apk",
-    "publishedAt": "2026-12-20T13:32:15Z",
-    "notes": "Ausência com toggle Dia inteiro e Ações Rápidas ativadas (Bloquear/Reativar Agenda e Enviar Mensagem no WhatsApp).",
+    "versionCode": 78,
+    "versionName": "1.0.78",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.agende-v1.0.78/agende.apk",
+    "publishedAt": "2026-12-20T13:48:23Z",
+    "notes": "Atualização com melhorias de desempenho e correções gerais.",
     "forceUpdate": false
   },
   "com.lumi.idiomas": {
