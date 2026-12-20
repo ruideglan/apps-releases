@@ -66,11 +66,11 @@
     "forceUpdate": false
   },
   "com.cleantv.launcher": {
-    "versionCode": 24,
-    "versionName": "2.1.4",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.cleantv.launcher-v2.1.4/lucenatv.apk",
-    "publishedAt": "2026-12-20T17:10:25Z",
-    "notes": "Compatibilidade Fire TV: layout de configurações responsivo e verificação de ADB, launcher e acessibilidade",
+    "versionCode": 25,
+    "versionName": "2.1.5",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.cleantv.launcher-v2.1.5/lucenatv.apk",
+    "publishedAt": "2026-12-20T17:22:26Z",
+    "notes": "Fire TV: configurações em tela cheia real, fallback ADB local/Wi-Fi e fluxo de acessibilidade sem PC",
     "forceUpdate": false
   },
   "com.retanumerica.app": {
