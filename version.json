@@ -8,11 +8,11 @@
     "forceUpdate": false
   },
   "com.agende": {
-    "versionCode": 75,
-    "versionName": "1.0.75",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.agende-v1.0.75/agende.apk",
-    "publishedAt": "2026-12-20T13:24:47Z",
-    "notes": "Correção crítica: feriados importados (formato MM-dd) agora fecham corretamente a Agenda interna.",
+    "versionCode": 76,
+    "versionName": "1.0.76",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.agende-v1.0.76/agende.apk",
+    "publishedAt": "2026-12-20T13:32:15Z",
+    "notes": "Ausência com toggle Dia inteiro e Ações Rápidas ativadas (Bloquear/Reativar Agenda e Enviar Mensagem no WhatsApp).",
     "forceUpdate": false
   },
   "com.lumi.idiomas": {
