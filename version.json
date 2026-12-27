@@ -66,11 +66,11 @@
     "forceUpdate": false
   },
   "com.cleantv.launcher": {
-    "versionCode": 25,
-    "versionName": "2.1.5",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.cleantv.launcher-v2.1.5/lucenatv.apk",
-    "publishedAt": "2026-12-20T17:22:26Z",
-    "notes": "Fire TV: configurações em tela cheia real, fallback ADB local/Wi-Fi e fluxo de acessibilidade sem PC",
+    "versionCode": 26,
+    "versionName": "2.1.6",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.cleantv.launcher-v2.1.6/lucenatv.apk",
+    "publishedAt": "2026-12-27T12:50:09Z",
+    "notes": "UX/UI nativo: animações Lottie leves no ADB/OTA/busca vazia e foco D-pad mais suave nos cards e abas",
     "forceUpdate": false
   },
   "com.retanumerica.app": {
