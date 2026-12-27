@@ -8,11 +8,11 @@
     "forceUpdate": false
   },
   "com.agende": {
-    "versionCode": 78,
-    "versionName": "1.0.78",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.agende-v1.0.78/agende.apk",
-    "publishedAt": "2026-12-20T13:48:23Z",
-    "notes": "Atualização com melhorias de desempenho e correções gerais.",
+    "versionCode": 79,
+    "versionName": "1.0.79",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.agende-v1.0.79/agende.apk",
+    "publishedAt": "2026-12-27T12:53:11Z",
+    "notes": "Melhorias de UX/UI com animações suaves (motion): menu inferior e lateral com indicador deslizante, transições e ícone animado no tutorial inicial, loading/estados animados na confirmação pública e pulso suave nos aniversariantes do Dashboard.",
     "forceUpdate": false
   },
   "com.lumi.idiomas": {
