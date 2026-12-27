@@ -32,11 +32,11 @@
     "forceUpdate": false
   },
   "com.denaro": {
-    "versionCode": 68,
-    "versionName": "1.5.68",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.denaro-v1.5.68/denaro.apk",
-    "publishedAt": "2026-12-12T12:49:36Z",
-    "notes": "Atualização com melhorias de desempenho e correções gerais.",
+    "versionCode": 69,
+    "versionName": "1.5.69",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.denaro-v1.5.69/denaro.apk",
+    "publishedAt": "2026-12-27T17:05:02Z",
+    "notes": "Melhorias de UX/UI e animações: transições suaves entre telas e etapas do assistente (Motion), indicador animado na barra inferior, count-up nos cards de resumo e microanimação no Toast (Anime.js), e loaders/estados vazios vetoriais offline (Lottie).",
     "forceUpdate": false
   },
   "com.treselascalc.app": {
