@@ -8,11 +8,11 @@
     "forceUpdate": false
   },
   "com.agende": {
-    "versionCode": 80,
-    "versionName": "1.0.80",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.agende-v1.0.80/agende.apk",
-    "publishedAt": "2026-12-27T17:46:11Z",
-    "notes": "Correção na normalização de telefones ao abrir o WhatsApp pela lista de aniversariantes e agendamentos do Dashboard (trata DDI 55, DDD 55, zeros à esquerda, +55 0..., números internacionais e oculta ícone para números inválidos).",
+    "versionCode": 81,
+    "versionName": "1.0.81",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.agende-v1.0.81/agende.apk",
+    "publishedAt": "2026-12-27T18:44:20Z",
+    "notes": "Substitui ícone estático de bolo por ícone de festa animado (PartyPopper) no card de Aniversariantes e troca balão genérico pelo ícone real do WhatsApp (IoLogoWhatsapp) em Aniversariantes e Agendamentos no Dashboard.",
     "forceUpdate": false
   },
   "com.lumi.idiomas": {
