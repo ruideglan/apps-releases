@@ -4,15 +4,15 @@
     "versionName": "1.0.58",
     "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.nutreiner-v1.0.58/nutreiner.apk",
     "publishedAt": "2026-12-27T14:30:00Z",
-    "notes": "Melhorias de UX/UI com anima\u00e7\u00f5es (Motion): hero da Landing, carrossel de funcionalidades, cards de planos, formul\u00e1rio de Login e mensagens de feedback. Build release assinado para OTA.",
+    "notes": "Melhorias de UX/UI com animações (Motion): hero da Landing, carrossel de funcionalidades, cards de planos, formulário de Login e mensagens de feedback. Build release assinado para OTA.",
     "forceUpdate": false
   },
   "com.agende": {
-    "versionCode": 79,
-    "versionName": "1.0.79",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.agende-v1.0.79/agende.apk",
-    "publishedAt": "2026-12-27T12:53:11Z",
-    "notes": "Melhorias de UX/UI com anima\u00e7\u00f5es suaves (motion): menu inferior e lateral com indicador deslizante, transi\u00e7\u00f5es e \u00edcone animado no tutorial inicial, loading/estados animados na confirma\u00e7\u00e3o p\u00fablica e pulso suave nos aniversariantes do Dashboard.",
+    "versionCode": 80,
+    "versionName": "1.0.80",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.agende-v1.0.80/agende.apk",
+    "publishedAt": "2026-12-27T17:46:11Z",
+    "notes": "Correção na normalização de telefones ao abrir o WhatsApp pela lista de aniversariantes e agendamentos do Dashboard (trata DDI 55, DDD 55, zeros à esquerda, +55 0..., números internacionais e oculta ícone para números inválidos).",
     "forceUpdate": false
   },
   "com.lumi.idiomas": {
@@ -20,7 +20,7 @@
     "versionName": "1.5.24",
     "apkUrl": "https://github.com/ruideglan/lumi-releases/releases/latest/download/app-debug.apk",
     "publishedAt": "2026-09-27T21:11:06Z",
-    "notes": "Atualiza\u00e7\u00e3o com melhorias de desempenho e corre\u00e7\u00f5es gerais.",
+    "notes": "Atualização com melhorias de desempenho e correções gerais.",
     "forceUpdate": false
   },
   "com.lumi.numeros": {
@@ -28,7 +28,7 @@
     "versionName": "1.5.34",
     "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.lumi.numeros-v1.5.34/lumi_numeros.apk",
     "publishedAt": "2026-10-04T03:15:20Z",
-    "notes": "Melhorias de desempenho e corre\u00e7\u00f5es gerais.",
+    "notes": "Melhorias de desempenho e correções gerais.",
     "forceUpdate": false
   },
   "com.denaro": {
@@ -36,7 +36,7 @@
     "versionName": "1.5.69",
     "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.denaro-v1.5.69/denaro.apk",
     "publishedAt": "2026-12-27T17:05:02Z",
-    "notes": "Melhorias de UX/UI e anima\u00e7\u00f5es: transi\u00e7\u00f5es suaves entre telas e etapas do assistente (Motion), indicador animado na barra inferior, count-up nos cards de resumo e microanima\u00e7\u00e3o no Toast (Anime.js), e loaders/estados vazios vetoriais offline (Lottie).",
+    "notes": "Melhorias de UX/UI e animações: transições suaves entre telas e etapas do assistente (Motion), indicador animado na barra inferior, count-up nos cards de resumo e microanimação no Toast (Anime.js), e loaders/estados vazios vetoriais offline (Lottie).",
     "forceUpdate": false
   },
   "com.treselascalc.app": {
@@ -44,7 +44,7 @@
     "versionName": "1.0.4",
     "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.treselascalc-v1.0.4/treselascalc.apk",
     "publishedAt": "2026-11-11T03:20:40Z",
-    "notes": "Implementa\u00e7\u00e3o do plugin nativo AppInstaller e suporte a atualiza\u00e7\u00e3o OTA direta via FileProvider",
+    "notes": "Implementação do plugin nativo AppInstaller e suporte a atualização OTA direta via FileProvider",
     "forceUpdate": false
   },
   "com.treselascalc": {
@@ -52,7 +52,7 @@
     "versionName": "1.0.4",
     "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.treselascalc-v1.0.4/treselascalc.apk",
     "publishedAt": "2026-11-11T03:20:40Z",
-    "notes": "Implementa\u00e7\u00e3o do plugin nativo AppInstaller e suporte a atualiza\u00e7\u00e3o OTA direta via FileProvider",
+    "notes": "Implementação do plugin nativo AppInstaller e suporte a atualização OTA direta via FileProvider",
     "forceUpdate": false
   },
   "com.lucenastudio.paintweb": {
@@ -70,7 +70,7 @@
     "versionName": "2.1.6",
     "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.cleantv.launcher-v2.1.6/lucenatv.apk",
     "publishedAt": "2026-12-27T12:50:09Z",
-    "notes": "UX/UI nativo: anima\u00e7\u00f5es Lottie leves no ADB/OTA/busca vazia e foco D-pad mais suave nos cards e abas",
+    "notes": "UX/UI nativo: animações Lottie leves no ADB/OTA/busca vazia e foco D-pad mais suave nos cards e abas",
     "forceUpdate": false
   },
   "com.retanumerica.app": {
@@ -78,7 +78,7 @@
     "versionName": "1.0.0",
     "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.retanumerica.app-v1.0.0/retanumerica.apk",
     "publishedAt": "2026-12-15T00:40:20Z",
-    "notes": "Vers\u00e3o inicial da Reta Num\u00e9rica Interativa (1 a 100) em app Android offline com 100 \u00e1udios embutidos.",
+    "notes": "Versão inicial da Reta Numérica Interativa (1 a 100) em app Android offline com 100 áudios embutidos.",
     "forceUpdate": false
   }
 }
