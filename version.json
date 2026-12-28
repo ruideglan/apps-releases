@@ -1,10 +1,10 @@
 {
   "com.nutreiner": {
-    "versionCode": 63,
-    "versionName": "1.0.62",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.nutreiner-v1.0.62/nutreiner.apk",
-    "publishedAt": "2026-12-28T01:58:00Z",
-    "notes": "Redesign real de UX/UI nos menus e no Perfil: Sidebar agrupada com acordeões animados e seletor de tema segmentado, MobileNavBar estilo dock flutuante com pill deslizante, TopNavBar limpa e tela de Perfil em abas focadas com listas agrupadas estilo app nativo.",
+    "versionCode": 64,
+    "versionName": "1.0.63",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.nutreiner-v1.0.63/nutreiner.apk",
+    "publishedAt": "2026-12-28T12:06:30Z",
+    "notes": "Correção completa das notificações: unificado o controle de alertas de refeição (dieta e lembrete fixo) em Alertas & Preferências com cancelamento automático de alarmes legados, correção de conflito de IDs (9998/9999/1001..1999), redirecionamento ao tocar no lembrete de refeição, controle separado para mensagens e avisos, cancelamento no logout e ícone próprio para refeições.",
     "forceUpdate": false
   },
   "com.agende": {
