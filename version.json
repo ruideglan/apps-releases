@@ -1,10 +1,10 @@
 {
   "com.nutreiner": {
-    "versionCode": 65,
-    "versionName": "1.0.64",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.nutreiner-v1.0.64/nutreiner.apk",
-    "publishedAt": "2026-12-28T15:10:55Z",
-    "notes": "Correção do sino de notificações (registra ativações, desativações e mudanças de horário em treino, refeição e mensagens/avisos) e blindagem do cancelamento nativo de alarmes (varredura defensiva de IDs órfãos 1..50 e 1001..1050, proteção contra corrida assíncrona ao alternar chaves e reconciliação ao voltar ao app).",
+    "versionCode": 66,
+    "versionName": "1.0.65",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.nutreiner-v1.0.65/nutreiner.apk",
+    "publishedAt": "2026-12-29T22:48:49Z",
+    "notes": "Novo container unificado na tela de Perfil com aba ativa conectada e curvas côncavas suaves (claro e escuro, mobile e desktop).",
     "forceUpdate": false
   },
   "com.agende": {
