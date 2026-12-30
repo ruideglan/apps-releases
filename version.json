@@ -8,12 +8,12 @@
     "forceUpdate": false
   },
   "com.agende": {
-    "versionCode": 82,
-    "versionName": "1.0.82",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.agende-v1.0.82/agende.apk",
-    "sha256": "e3c7c15b70221e8fba9fb57b37de7e4a64e8a54b31ee03c5b4070f65d0adb206",
-    "publishedAt": "2026-12-30T12:17:55Z",
-    "notes": "Congela o prazo de trial na data de cadastro, corrige fallback de 15 dias em Jarvis > Planos, oculta planos inativos/cortesia do modal de contratação e reutiliza APK em cache no retry OTA.",
+    "versionCode": 83,
+    "versionName": "1.0.83",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.agende-v1.0.83/agende.apk",
+    "sha256": "4f5161f455b065de5949a732c8798e98e664c5a7ecc48f5034e1aeae226b9e45",
+    "publishedAt": "2026-12-30T18:30:16Z",
+    "notes": "Corrige o deslocamento horizontal da barra verde indicadora da aba ativa no menu inferior mobile (conflito entre layoutId e translate-x).",
     "forceUpdate": false
   },
   "com.lumi.idiomas": {
