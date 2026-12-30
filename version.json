@@ -40,21 +40,21 @@
     "forceUpdate": false
   },
   "com.treselascalc.app": {
-    "versionCode": 6,
-    "versionName": "1.0.5",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.treselascalc-v1.0.5/treselascalc.apk",
-    "sha256": "69211247b09c0339a0032ec49a1220262dfd05ef0dbbac161cbd7e37f8487c64",
-    "publishedAt": "2026-12-30T02:41:03Z",
-    "notes": "Correcoes de seguranca: APK release assinado, verificacao de integridade SHA-256/assinatura no OTA, politica de senha reforcada e cabecalhos de seguranca.",
+    "versionCode": 7,
+    "versionName": "1.0.6",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.treselascalc-v1.0.6/treselascalc.apk",
+    "sha256": "d057a43ccda6ec57456b7345e7793f3ad2a96f19b228c84f166c65feaa9f36fa",
+    "publishedAt": "2026-12-30T03:28:46Z",
+    "notes": "Limite mensal de 20 simulacoes sincronizado no servidor em todos os dispositivos e validacao reforcada de senhas comuns.",
     "forceUpdate": false
   },
   "com.treselascalc": {
-    "versionCode": 6,
-    "versionName": "1.0.5",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.treselascalc-v1.0.5/treselascalc.apk",
-    "sha256": "69211247b09c0339a0032ec49a1220262dfd05ef0dbbac161cbd7e37f8487c64",
-    "publishedAt": "2026-12-30T02:41:03Z",
-    "notes": "Correcoes de seguranca: APK release assinado, verificacao de integridade SHA-256/assinatura no OTA, politica de senha reforcada e cabecalhos de seguranca.",
+    "versionCode": 7,
+    "versionName": "1.0.6",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.treselascalc-v1.0.6/treselascalc.apk",
+    "sha256": "d057a43ccda6ec57456b7345e7793f3ad2a96f19b228c84f166c65feaa9f36fa",
+    "publishedAt": "2026-12-30T03:28:46Z",
+    "notes": "Limite mensal de 20 simulacoes sincronizado no servidor em todos os dispositivos e validacao reforcada de senhas comuns.",
     "forceUpdate": false
   },
   "com.lucenastudio.paintweb": {
