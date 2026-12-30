@@ -69,11 +69,11 @@
     "forceUpdate": false
   },
   "com.cleantv.launcher": {
-    "versionCode": 26,
-    "versionName": "2.1.6",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.cleantv.launcher-v2.1.6/lucenatv.apk",
-    "publishedAt": "2026-12-27T12:50:09Z",
-    "notes": "UX/UI nativo: animações Lottie leves no ADB/OTA/busca vazia e foco D-pad mais suave nos cards e abas",
+    "versionCode": 27,
+    "versionName": "2.1.7",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.cleantv.launcher-v2.1.7/lucenatv.apk",
+    "publishedAt": "2026-12-30T12:20:09Z",
+    "notes": "Correção OTA: reuso de cache de APK, download atômico (.part) e limpeza inteligente",
     "forceUpdate": false
   },
   "com.retanumerica.app": {
