@@ -40,19 +40,21 @@
     "forceUpdate": false
   },
   "com.treselascalc.app": {
-    "versionCode": 5,
-    "versionName": "1.0.4",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.treselascalc-v1.0.4/treselascalc.apk",
-    "publishedAt": "2026-11-11T03:20:40Z",
-    "notes": "Implementação do plugin nativo AppInstaller e suporte a atualização OTA direta via FileProvider",
+    "versionCode": 6,
+    "versionName": "1.0.5",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.treselascalc-v1.0.5/treselascalc.apk",
+    "sha256": "69211247b09c0339a0032ec49a1220262dfd05ef0dbbac161cbd7e37f8487c64",
+    "publishedAt": "2026-12-30T02:41:03Z",
+    "notes": "Correcoes de seguranca: APK release assinado, verificacao de integridade SHA-256/assinatura no OTA, politica de senha reforcada e cabecalhos de seguranca.",
     "forceUpdate": false
   },
   "com.treselascalc": {
-    "versionCode": 5,
-    "versionName": "1.0.4",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.treselascalc-v1.0.4/treselascalc.apk",
-    "publishedAt": "2026-11-11T03:20:40Z",
-    "notes": "Implementação do plugin nativo AppInstaller e suporte a atualização OTA direta via FileProvider",
+    "versionCode": 6,
+    "versionName": "1.0.5",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.treselascalc-v1.0.5/treselascalc.apk",
+    "sha256": "69211247b09c0339a0032ec49a1220262dfd05ef0dbbac161cbd7e37f8487c64",
+    "publishedAt": "2026-12-30T02:41:03Z",
+    "notes": "Correcoes de seguranca: APK release assinado, verificacao de integridade SHA-256/assinatura no OTA, politica de senha reforcada e cabecalhos de seguranca.",
     "forceUpdate": false
   },
   "com.lucenastudio.paintweb": {
