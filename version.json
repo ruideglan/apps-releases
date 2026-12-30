@@ -8,11 +8,12 @@
     "forceUpdate": false
   },
   "com.agende": {
-    "versionCode": 81,
-    "versionName": "1.0.81",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.agende-v1.0.81/agende.apk",
-    "publishedAt": "2026-12-27T18:44:20Z",
-    "notes": "Substitui ícone estático de bolo por ícone de festa animado (PartyPopper) no card de Aniversariantes e troca balão genérico pelo ícone real do WhatsApp (IoLogoWhatsapp) em Aniversariantes e Agendamentos no Dashboard.",
+    "versionCode": 82,
+    "versionName": "1.0.82",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.agende-v1.0.82/agende.apk",
+    "sha256": "e3c7c15b70221e8fba9fb57b37de7e4a64e8a54b31ee03c5b4070f65d0adb206",
+    "publishedAt": "2026-12-30T12:17:55Z",
+    "notes": "Congela o prazo de trial na data de cadastro, corrige fallback de 15 dias em Jarvis > Planos, oculta planos inativos/cortesia do modal de contratação e reutiliza APK em cache no retry OTA.",
     "forceUpdate": false
   },
   "com.lumi.idiomas": {
