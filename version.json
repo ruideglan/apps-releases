@@ -41,21 +41,21 @@
     "forceUpdate": false
   },
   "com.treselascalc.app": {
-    "versionCode": 9,
-    "versionName": "1.0.8",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.treselascalc-v1.0.8/treselascalc.apk",
-    "sha256": "16837d49eb718263ebe05212046b609da360d0faaee67114c6f30e1641c39441",
-    "publishedAt": "2026-12-30T04:17:22Z",
-    "notes": "Novidades desta versão:\n- Reuso de cache validado e download atômico na atualização OTA (evita baixar o APK novamente ao tentar instalar outra vez)\n- Correção do fundo transparente no menu Outros, barra inferior e cabeçalho mobile\n- Exibição do canal e versão do app no rodapé da sidebar com verificação manual de atualização OTA",
+    "versionCode": 10,
+    "versionName": "1.0.9",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.treselascalc-v1.0.9/treselascalc.apk",
+    "sha256": "d72334791d3e8cf6be388d300d69959049dc2226d02b27034b3fc5cd74152838",
+    "publishedAt": "2026-12-31T03:29:19Z",
+    "notes": "Novo Dashboard com saudacao, acoes rapidas, indicadores financeiros, barras de limite, produtos em destaque, checklist de primeiros passos e correcao do tutorial inicial.",
     "forceUpdate": false
   },
   "com.treselascalc": {
-    "versionCode": 9,
-    "versionName": "1.0.8",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.treselascalc-v1.0.8/treselascalc.apk",
-    "sha256": "16837d49eb718263ebe05212046b609da360d0faaee67114c6f30e1641c39441",
-    "publishedAt": "2026-12-30T04:17:22Z",
-    "notes": "Novidades desta versão:\n- Reuso de cache validado e download atômico na atualização OTA (evita baixar o APK novamente ao tentar instalar outra vez)\n- Correção do fundo transparente no menu Outros, barra inferior e cabeçalho mobile\n- Exibição do canal e versão do app no rodapé da sidebar com verificação manual de atualização OTA",
+    "versionCode": 10,
+    "versionName": "1.0.9",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.treselascalc-v1.0.9/treselascalc.apk",
+    "sha256": "d72334791d3e8cf6be388d300d69959049dc2226d02b27034b3fc5cd74152838",
+    "publishedAt": "2026-12-31T03:29:19Z",
+    "notes": "Novo Dashboard com saudacao, acoes rapidas, indicadores financeiros, barras de limite, produtos em destaque, checklist de primeiros passos e correcao do tutorial inicial.",
     "forceUpdate": false
   },
   "com.lucenastudio.paintweb": {
