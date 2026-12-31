@@ -85,12 +85,12 @@
     "forceUpdate": false
   },
   "com.priorizai": {
-    "versionCode": 3,
-    "versionName": "1.2",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.priorizai-v1.2/priorizai.apk",
-    "sha256": "d731190b79ad7f5f32e315e0bb6cb544e286d7095362bc47952948cea62decea",
-    "publishedAt": "2026-12-31T13:30:16Z",
-    "notes": "Sistema de atualizacao OTA automatico, separacao OTA vs Play Store e correcao dos favoritos.",
+    "versionCode": 4,
+    "versionName": "1.3",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.priorizai-v1.3/priorizai.apk",
+    "sha256": "5d1f85f5192e367026fb981388e6fff223bca05c98b0d0ae326d43cdf6a47dcf",
+    "publishedAt": "2026-12-31T19:58:39Z",
+    "notes": "Paginas de Politica de Privacidade e Termos de Uso.",
     "forceUpdate": false
   }
 }
