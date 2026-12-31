@@ -41,21 +41,21 @@
     "forceUpdate": false
   },
   "com.treselascalc.app": {
-    "versionCode": 10,
-    "versionName": "1.0.9",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.treselascalc-v1.0.9/treselascalc.apk",
-    "sha256": "d72334791d3e8cf6be388d300d69959049dc2226d02b27034b3fc5cd74152838",
-    "publishedAt": "2026-12-31T03:29:19Z",
-    "notes": "Novo Dashboard com saudacao, acoes rapidas, indicadores financeiros, barras de limite, produtos em destaque, checklist de primeiros passos e correcao do tutorial inicial.",
+    "versionCode": 11,
+    "versionName": "1.0.10",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.treselascalc-v1.0.10/treselascalc.apk",
+    "sha256": "6e53732b4a524c6168c54922da786ab84e763a0f5f9030c12b47fdc3ab3faa7b",
+    "publishedAt": "2026-12-31T03:38:23Z",
+    "notes": "Correcoes no Dashboard e navegacao: reset de scroll ao trocar aba, KPIs em layout 2+1 no mobile, botoes rapidos em quadrado arredondado (rounded-lg) e bloqueio de selecao acidental de texto fora de campos editaveis.",
     "forceUpdate": false
   },
   "com.treselascalc": {
-    "versionCode": 10,
-    "versionName": "1.0.9",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.treselascalc-v1.0.9/treselascalc.apk",
-    "sha256": "d72334791d3e8cf6be388d300d69959049dc2226d02b27034b3fc5cd74152838",
-    "publishedAt": "2026-12-31T03:29:19Z",
-    "notes": "Novo Dashboard com saudacao, acoes rapidas, indicadores financeiros, barras de limite, produtos em destaque, checklist de primeiros passos e correcao do tutorial inicial.",
+    "versionCode": 11,
+    "versionName": "1.0.10",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.treselascalc-v1.0.10/treselascalc.apk",
+    "sha256": "6e53732b4a524c6168c54922da786ab84e763a0f5f9030c12b47fdc3ab3faa7b",
+    "publishedAt": "2026-12-31T03:38:23Z",
+    "notes": "Correcoes no Dashboard e navegacao: reset de scroll ao trocar aba, KPIs em layout 2+1 no mobile, botoes rapidos em quadrado arredondado (rounded-lg) e bloqueio de selecao acidental de texto fora de campos editaveis.",
     "forceUpdate": false
   },
   "com.lucenastudio.paintweb": {
