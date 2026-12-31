@@ -83,5 +83,14 @@
     "publishedAt": "2026-12-15T00:40:20Z",
     "notes": "Versão inicial da Reta Numérica Interativa (1 a 100) em app Android offline com 100 áudios embutidos.",
     "forceUpdate": false
+  },
+  "com.priorizai": {
+    "versionCode": 3,
+    "versionName": "1.2",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.priorizai-v1.2/priorizai.apk",
+    "sha256": "d731190b79ad7f5f32e315e0bb6cb544e286d7095362bc47952948cea62decea",
+    "publishedAt": "2026-12-31T13:30:16Z",
+    "notes": "Sistema de atualizacao OTA automatico, separacao OTA vs Play Store e correcao dos favoritos.",
+    "forceUpdate": false
   }
 }
