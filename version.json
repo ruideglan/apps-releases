@@ -41,21 +41,21 @@
     "forceUpdate": false
   },
   "com.treselascalc.app": {
-    "versionCode": 12,
-    "versionName": "1.0.11",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.treselascalc-v1.0.11/treselascalc.apk",
-    "sha256": "56e30df5bef6cb1b74b8bf8f825fb3887dd7a2a4b98cf836ed608ff425049777",
-    "publishedAt": "2026-12-31T13:29:59Z",
-    "notes": "Separacao OTA e Play Store: buildType ota (debuggable=false com REQUEST_INSTALL_PACKAGES) e release AAB (sem REQUEST_INSTALL_PACKAGES, minify/shrinkResources), onTrimMemory e checagem de permissao preservando cache.",
+    "versionCode": 13,
+    "versionName": "1.0.12",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.treselascalc-v1.0.12/treselascalc.apk",
+    "sha256": "47966a8709d58134fb6bbeb50ddece4d7ba1300049bb78e5c65bd34a9760bab5",
+    "publishedAt": "2026-12-31T13:45:32Z",
+    "notes": "Correcao de 3 erros de lint (no-empty) em appUpdateService.ts com comentarios descritivos nos blocos catch.",
     "forceUpdate": false
   },
   "com.treselascalc": {
-    "versionCode": 12,
-    "versionName": "1.0.11",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.treselascalc-v1.0.11/treselascalc.apk",
-    "sha256": "56e30df5bef6cb1b74b8bf8f825fb3887dd7a2a4b98cf836ed608ff425049777",
-    "publishedAt": "2026-12-31T13:29:59Z",
-    "notes": "Separacao OTA e Play Store: buildType ota (debuggable=false com REQUEST_INSTALL_PACKAGES) e release AAB (sem REQUEST_INSTALL_PACKAGES, minify/shrinkResources), onTrimMemory e checagem de permissao preservando cache.",
+    "versionCode": 13,
+    "versionName": "1.0.12",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.treselascalc-v1.0.12/treselascalc.apk",
+    "sha256": "47966a8709d58134fb6bbeb50ddece4d7ba1300049bb78e5c65bd34a9760bab5",
+    "publishedAt": "2026-12-31T13:45:32Z",
+    "notes": "Correcao de 3 erros de lint (no-empty) em appUpdateService.ts com comentarios descritivos nos blocos catch.",
     "forceUpdate": false
   },
   "com.lucenastudio.paintweb": {
