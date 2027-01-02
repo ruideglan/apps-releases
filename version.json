@@ -33,10 +33,10 @@
     "forceUpdate": false
   },
   "com.denaro": {
-    "versionCode": 79,
-    "versionName": "1.5.79",
-    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.denaro-v1.5.79/denaro.apk",
-    "publishedAt": "2027-01-02T03:19:37Z",
+    "versionCode": 80,
+    "versionName": "1.5.80",
+    "apkUrl": "https://github.com/ruideglan/apps-releases/releases/download/com.denaro-v1.5.80/denaro.apk",
+    "publishedAt": "2027-01-02T12:23:16Z",
     "notes": "Atualização com melhorias de desempenho e correções gerais.",
     "forceUpdate": false
   },
